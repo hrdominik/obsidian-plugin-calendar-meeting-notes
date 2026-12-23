@@ -1,0 +1,9 @@
+{
+  "id": "calendar-meeting-notes",
+  "name": "Calendar Meeting Notes",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Turn events from your macOS calendars into organized meeting notes with project matching and custom templates.",
+  "author": "hrdominik",
+  "isDesktopOnly": true
+}
